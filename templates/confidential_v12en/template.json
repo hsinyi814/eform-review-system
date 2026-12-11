@@ -1,0 +1,16 @@
+{
+ "name": "confidential_v12en",
+ "title": "教職員工生保密同意書",
+ "version": "版次 1.2（ISMS 英文版 Confidentiality Agreement）",
+ "role": "confidential",
+ "page_no": 2,
+ "fields": [
+  {"key": "p2.signer_name_body", "label": "保密同意書｜立同意書人(本文)", "kind": "signature", "bbox": [210, 455, 590, 530]},
+  {"key": "p2.signer_signature", "label": "保密同意書｜立同意書人(簽章)", "kind": "signature", "bbox": [425, 1238, 1060, 1342]},
+  {"key": "p2.service_unit", "label": "保密同意書｜服務單位（不審核）", "kind": "text", "bbox": [305, 1342, 900, 1400], "audit": false},
+  {"key": "p2.date", "label": "保密同意書｜日期（不審核）", "kind": "date", "bbox": [150, 1545, 1060, 1605], "audit": false}
+ ],
+ "masks": [],
+ "source": "由一份英文版示範表單去除填寫內容後製作，150 DPI；Job Position、ID 欄不辨識",
+ "size": [1240, 1753]
+}

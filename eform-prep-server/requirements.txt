@@ -1,0 +1,9 @@
+# Python 3.12（Windows 64 位元）
+numpy==2.3.5
+opencv-contrib-python==4.10.0.84
+pypdfium2==5.14.0
+Pillow==11.3.0
+# Windows 上用 Microsoft Word 把 .doc/.docx 轉成 PDF（沒有 Word 時會改用 LibreOffice）
+pywin32==311; sys_platform == "win32"
+# eform-hwr（手寫辨識）也用這個環境（eform-v11\.venv）：模型偶爾輸出簡體字，轉回繁體再比對姓名
+opencc-python-reimplemented==0.1.7

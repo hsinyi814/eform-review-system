@@ -1,0 +1,74 @@
+{
+  "name": "confidential_pims12_compact",
+  "title": "員工個人資料保密同意書",
+  "version": "PIMS-D-001 1.2 (compact)",
+  "role": "confidential",
+  "page_no": 2,
+  "fields": [
+    {
+      "key": "p2.signer_name_body",
+      "label": "保密同意書｜立同意書人(本文)",
+      "kind": "signature",
+      "bbox": [
+        382,
+        375,
+        583,
+        442
+      ]
+    },
+    {
+      "key": "p2.signer_signature",
+      "label": "保密同意書｜立同意書人(簽章)",
+      "kind": "signature",
+      "bbox": [
+        447,
+        1109,
+        1042,
+        1194
+      ]
+    },
+    {
+      "key": "p2.service_unit",
+      "label": "保密同意書｜服務單位（不審核）",
+      "kind": "text",
+      "bbox": [
+        310,
+        1196,
+        1042,
+        1253
+      ],
+      "audit": false
+    },
+    {
+      "key": "p2.date",
+      "label": "保密同意書｜日期（不審核）",
+      "kind": "date",
+      "bbox": [
+        658,
+        1402,
+        1109,
+        1474
+      ],
+      "audit": false
+    }
+  ],
+  "masks": [
+    [
+      308,
+      1253,
+      1042,
+      1320
+    ],
+    [
+      836,
+      1310,
+      1142,
+      1380
+    ]
+  ],
+  "source": "Blank layout reconstructed from sample; personal entries masked.",
+  "size": [
+    1241,
+    1754
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3eMj6Iv0YTE0t0akUPk+lSu4c9irSEQ8+EeIqRvekziJoAbXstIZUzECZ8q9A/QkisYGA+VGMbpMqcjjJ21eNI1tf/+fwTGN6vZZmrVQVbeASK8l5fDHpN6zJLD3b8cD9+QEfwST9bnGm+7VM17+2mRTM9mXStRXMk5jGAnOWYZMXrE3XfjdkOj3LWdF9mqZdw1L3zz/iTIaqwxP7hnlEgRpoQEHMNhHzacLsmaRi7l44wCexYA74QWpLEBVVYFoCJ2pfaELDsktkF3MMWDiVrCLF1uw4f/Y8GbUR5Iu8cf61axZ1c1knSHzEGMAsr9USEDZB+1E+78WEouwRV5LywIDAQAB",
+  "name": "工讀審核處理系統",
+  "version": "20.0.0",
+  "version_name": "eform_ver 11.3",
+  "description": "讀取批次簽核頁中所有聘用人員，一鍵啟動本機服務、在背景下載需核對的附件並送到本機前置處理服務（轉 PDF、轉正對齊、切出簽名與日期欄位），再合併手寫辨識服務（eform-hwr）的審核結果，在批次簽核頁上標示每位人員的狀態。資料只存在本機，不會點擊或修改簽核。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "unlimitedStorage",
+    "offscreen",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "https://example.org/Eform/*",
+    "file:///*",
+    "http://127.0.0.1:8777/*",
+    "http://127.0.0.1:8778/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "工讀審核處理系統"
+  }
+}

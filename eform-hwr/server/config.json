@@ -1,0 +1,17 @@
+{
+  "_說明": "手寫辨識設定。改完重新啟動 start_hwr.bat 才會生效。",
+  "vlm_url": "http://127.0.0.1:8080",
+  "model": "",
+  "engine_label": "PaddleOCR-VL-1.5",
+  "prompt": "OCR:",
+  "timeout": 180,
+  "max_tokens": 96,
+  "doc_max_tokens": 600,
+  "min_height": 64,
+  "max_side": 1280,
+  "logprobs": true,
+  "read_info_fields": true,
+  "conf_text": 65,
+  "conf_digit": 60,
+  "name_similarity": 0.5
+}

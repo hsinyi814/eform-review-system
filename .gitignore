@@ -1,0 +1,44 @@
+# Python 環境、快取：每台電腦自己用 第一次安裝.bat 建立
+.venv/
+__pycache__/
+*.pyc
+
+# 啟動器執行時產生的暫存（每台電腦不同）
+launcher/state/
+launcher/logs/
+launcher/*.launcher.json
+
+# demo 頁（含真實個資與測試附件）：只能留在本機，不能上傳到 GitHub
+demo/
+
+# 模型檔太大，不放進 Git（start_llama.bat 會自動下載）
+eform-hwr/models/*.gguf
+
+# 真實資料與 Demo
+demo/
+eform-data/
+eform-test/
+
+# 表單圖片（可能含簽名或內部文件）
+templates/**/template.png
+
+# Python 虛擬環境
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 本機設定與產物
+launcher/*.launcher.json
+*.log
+
+# 環境變數及金鑰
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 匯出結果
+辨識結果_*.csv
+anonymize-eform.ps1

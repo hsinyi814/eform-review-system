@@ -1,0 +1,74 @@
+{
+ "name": "confidential_v12p",
+ "title": "教職員工生保密同意書",
+ "version": "版次 1.2（ISMS 單表頭，紙本／掃描版）",
+ "role": "confidential",
+ "page_no": 2,
+ "fields": [
+  {
+   "key": "p2.signer_name_body",
+   "label": "保密同意書｜立同意書人(本文)",
+   "kind": "signature",
+   "bbox": [
+    348,
+    320,
+    595,
+    420
+   ]
+  },
+  {
+   "key": "p2.signer_signature",
+   "label": "保密同意書｜立同意書人(簽章)",
+   "kind": "signature",
+   "bbox": [
+    420,
+    1185,
+    960,
+    1290
+   ]
+  },
+  {
+   "key": "p2.service_unit",
+   "label": "保密同意書｜服務單位（不審核）",
+   "kind": "text",
+   "bbox": [
+    268,
+    1280,
+    800,
+    1340
+   ],
+   "audit": false
+  },
+  {
+   "key": "p2.date",
+   "label": "保密同意書｜日期（不審核）",
+   "kind": "date",
+   "bbox": [
+    552,
+    1480,
+    1095,
+    1560
+   ],
+   "audit": false
+  }
+ ],
+ "masks": [
+  [
+   268,
+   1340,
+   800,
+   1400
+  ],
+  [
+   790,
+   1395,
+   1150,
+   1460
+  ]
+ ],
+ "source": "由多份真實掃描樣本自動合成的空白表單（make_template_auto.py：對齊後只保留每份都有的印刷內容），150 DPI",
+ "size": [
+  1241,
+  1754
+ ]
+}

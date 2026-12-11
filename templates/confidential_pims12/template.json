@@ -1,0 +1,74 @@
+{
+ "name": "confidential_pims12",
+ "title": "員工個人資料保密同意書",
+ "version": "PIMS-D-001 版次 1.2",
+ "role": "confidential",
+ "page_no": 2,
+ "fields": [
+  {
+   "key": "p2.signer_name_body",
+   "label": "保密同意書｜立同意書人(本文)",
+   "kind": "signature",
+   "bbox": [
+    350,
+    335,
+    580,
+    425
+   ]
+  },
+  {
+   "key": "p2.signer_signature",
+   "label": "保密同意書｜立同意書人(簽章)",
+   "kind": "signature",
+   "bbox": [
+    420,
+    1190,
+    960,
+    1305
+   ]
+  },
+  {
+   "key": "p2.service_unit",
+   "label": "保密同意書｜服務單位（不審核）",
+   "kind": "text",
+   "bbox": [
+    270,
+    1305,
+    800,
+    1368
+   ],
+   "audit": false
+  },
+  {
+   "key": "p2.date",
+   "label": "保密同意書｜日期（不審核）",
+   "kind": "date",
+   "bbox": [
+    560,
+    1550,
+    1095,
+    1630
+   ],
+   "audit": false
+  }
+ ],
+ "masks": [
+  [
+   270,
+   1372,
+   800,
+   1440
+  ],
+  [
+   785,
+   1448,
+   1150,
+   1515
+  ]
+ ],
+ "source": "由多份真實掃描樣本自動合成的空白表單（make_template_auto.py：對齊後只保留每份都有的印刷內容），150 DPI",
+ "size": [
+  1241,
+  1754
+ ]
+}

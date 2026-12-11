@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px/1.5 system-ui, "Microsoft JhengHei", sans-serif; width: 340px; margin: 12px; }
+  h1 { font-size: 15px; margin: 0 0 6px; }
+  .state { font-size: 12px; color: #555; margin: 2px 0 0 0; }
+  button { width: 100%; padding: 8px; font-size: 14px; cursor: pointer; }
+  .row2 { display: flex; gap: 6px; margin-top: 8px; }
+  .row2 button { font-size: 12px; padding: 5px; }
+  .row2 button.quiet { color: #8a8a8a; }
+  .row2 button.danger { color: #b42318; }
+  .note { color: #b39572; font-size: 12px; line-height: 1.7; }
+  #msg { margin: 6px 0 0; color: #a16207; }
+  .stopwrap { text-align: center; margin: 4px 0 0; min-height: 18px; }
+  #stopSvc { color: #b42318; font-size: 12px; cursor: pointer; text-decoration: underline; background: none; border: 0; width: auto; padding: 0; }
+  #starting { color: #8a5a2b; font-size: 12px; }
+  #svcLine { color: #555; font-size: 12px; margin: 0 0 8px; }
+</style>
+</head>
+<body>
+  <h1>工讀審核處理系統</h1>
+  <div id="svcLine">服務狀態：檢查中…</div>
+  <button id="run">一鍵下載並前置處理</button>
+  <div class="stopwrap"><span id="starting" hidden>啟動中…</span><button id="stopSvc" hidden>關閉服務</button></div>
+  <div class="row2">
+    <button id="view">開啟結果頁</button>
+    <button id="clearCache" title="下次按一鍵處理時，所有人都重新處理（不沿用之前的結果）">清除處理紀錄</button>
+  </div>
+  <div class="row2">
+    <button id="wipe" class="danger" title="刪除所有附件備份、前置處理與辨識結果、處理紀錄、服務記錄">清除所有資料</button>
+    <button id="unmark" class="quiet">清除標示</button>
+  </div>
+  <div id="msg" class="note"></div>
+  <script src="config.js"></script>
+  <script src="resume.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+ "name": "confidential_v12",
+ "title": "教職員工生保密同意書",
+ "version": "版次 1.2（ISMS 單表頭）",
+ "role": "confidential",
+ "page_no": 2,
+ "fields": [
+  {
+   "key": "p2.signer_name_body",
+   "label": "保密同意書｜立同意書人(本文)",
+   "kind": "signature",
+   "bbox": [
+    350,
+    370,
+    471,
+    440
+   ]
+  },
+  {
+   "key": "p2.signer_signature",
+   "label": "保密同意書｜立同意書人(簽章)",
+   "kind": "signature",
+   "bbox": [
+    390,
+    815,
+    900,
+    945
+   ]
+  },
+  {
+   "key": "p2.service_unit",
+   "label": "保密同意書｜服務單位（不審核）",
+   "kind": "text",
+   "bbox": [
+    268,
+    945,
+    760,
+    995
+   ],
+   "audit": false
+  },
+  {
+   "key": "p2.date",
+   "label": "保密同意書｜日期（不審核）",
+   "kind": "date",
+   "bbox": [
+    590,
+    1265,
+    935,
+    1330
+   ],
+   "audit": false
+  }
+ ],
+ "masks": [
+  [
+   160,
+   1045,
+   700,
+   1095
+  ],
+  [
+   780,
+   1145,
+   1060,
+   1200
+  ]
+ ],
+ "source": "由測試附件（電子檔）移除簽名影像後產生，150 DPI",
+ "size": [
+  1242,
+  1755
+ ]
+}

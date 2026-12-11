@@ -1,0 +1,208 @@
+{
+ "name": "consent_v2",
+ "title": "獎助生暨學生兼任助理學習與勞僱型態同意書",
+ "version": "電子檔版",
+ "role": "consent",
+ "page_no": 1,
+ "fields": [
+  {
+   "key": "p1s.check",
+   "label": "學習與勞僱型態同意書｜勾選「獎助生」",
+   "kind": "checkbox",
+   "bbox": [
+    205,
+    104,
+    226,
+    134
+   ],
+   "audit": false,
+   "read": false
+  },
+  {
+   "key": "p1.check",
+   "label": "學習與勞僱型態同意書｜勾選「學生兼任助理」",
+   "kind": "checkbox",
+   "bbox": [
+    939,
+    104,
+    960,
+    134
+   ],
+   "audit": false,
+   "read": false
+  },
+  {
+   "key": "p1s.serial",
+   "label": "學習與勞僱型態同意書｜左欄經費流水號",
+   "kind": "serial",
+   "bbox": [
+    429,
+    100,
+    503,
+    138
+   ],
+   "audit": true
+  },
+  {
+   "key": "p1s.period",
+   "label": "學習與勞僱型態同意書｜左欄學習期間",
+   "kind": "period",
+   "bbox": [
+    612,
+    100,
+    926,
+    138
+   ]
+  },
+  {
+   "key": "p1.serial",
+   "label": "學習與勞僱型態同意書｜右欄經費流水號",
+   "kind": "serial",
+   "bbox": [
+    1234,
+    100,
+    1308,
+    138
+   ],
+   "audit": true
+  },
+  {
+   "key": "p1.period",
+   "label": "學習與勞僱型態同意書｜右欄僱用期間",
+   "kind": "period",
+   "bbox": [
+    1417,
+    100,
+    1676,
+    138
+   ]
+  },
+  {
+   "key": "p1s.scholar_signature",
+   "label": "學習與勞僱型態同意書｜左欄獎助生簽名",
+   "kind": "signature",
+   "bbox": [
+    268,
+    625,
+    425,
+    735
+   ]
+  },
+  {
+   "key": "p1s.date",
+   "label": "學習與勞僱型態同意書｜左欄簽名日期（不審核）",
+   "kind": "date",
+   "bbox": [
+    425,
+    625,
+    580,
+    735
+   ],
+   "audit": false
+  },
+  {
+   "key": "p1.assistant_signature",
+   "label": "學習與勞僱型態同意書｜右欄兼任助理簽名",
+   "kind": "signature",
+   "bbox": [
+    1096,
+    645,
+    1240,
+    708
+   ]
+  },
+  {
+   "key": "p1.date",
+   "label": "學習與勞僱型態同意書｜右欄簽名日期（不審核）",
+   "kind": "date",
+   "bbox": [
+    1240,
+    645,
+    1398,
+    708
+   ],
+   "audit": false
+  },
+  {
+   "key": "p1s.res_copyright_1",
+   "label": "學習與勞僱型態同意書｜研究成果歸屬｜著作權：指導教授僅為觀念指導",
+   "kind": "checkbox",
+   "bbox": [
+    201,
+    353,
+    228,
+    378
+   ],
+   "audit": false,
+   "read": false,
+   "inner": 0.1,
+   "ink_min": 0.01
+  },
+  {
+   "key": "p1s.res_copyright_2",
+   "label": "學習與勞僱型態同意書｜研究成果歸屬｜著作權：指導教授亦參與內容表達、共同享有",
+   "kind": "checkbox",
+   "bbox": [
+    201,
+    379,
+    228,
+    404
+   ],
+   "audit": false,
+   "read": false,
+   "inner": 0.1,
+   "ink_min": 0.01
+  },
+  {
+   "key": "p1s.res_patent_1",
+   "label": "學習與勞僱型態同意書｜研究成果歸屬｜專利權：學生自身為發明人",
+   "kind": "checkbox",
+   "bbox": [
+    201,
+    458,
+    228,
+    483
+   ],
+   "audit": false,
+   "read": false,
+   "inner": 0.1,
+   "ink_min": 0.01
+  },
+  {
+   "key": "p1s.res_patent_2",
+   "label": "學習與勞僱型態同意書｜研究成果歸屬｜專利權：學生自身非發明人",
+   "kind": "checkbox",
+   "bbox": [
+    201,
+    484,
+    228,
+    509
+   ],
+   "audit": false,
+   "read": false,
+   "inner": 0.1,
+   "ink_min": 0.01
+  },
+  {
+   "key": "p1s.res_patent_3",
+   "label": "學習與勞僱型態同意書｜研究成果歸屬｜專利權：指導教授列為共同發明人",
+   "kind": "checkbox",
+   "bbox": [
+    201,
+    511,
+    228,
+    536
+   ],
+   "audit": false,
+   "read": false,
+   "inner": 0.1,
+   "ink_min": 0.01
+  }
+ ],
+ "masks": [],
+ "source": "由測試附件（電子檔）移除簽名影像後產生，150 DPI",
+ "size": [
+  1755,
+  1242
+ ]
+}

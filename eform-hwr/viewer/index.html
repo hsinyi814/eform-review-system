@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手寫辨識結果｜工讀審核</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>手寫辨識結果 <span class="deco" aria-hidden="true">🧪</span></h1>
+  </div>
+  <div class="meta" id="meta">載入中…</div>
+</header>
+<main>
+  <div id="banner" class="banner" hidden></div>
+  <div class="cards" id="cards"></div>
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="搜尋姓名或編號">
+    <button id="expandAll">全部展開</button><button id="collapseAll">全部收合</button>
+    <button id="csv">匯出 CSV</button>
+    <span class="spacer"></span>
+    <button id="rerunAll" class="ghost">整批重新辨識</button>
+    <button id="deleteJob" class="danger">刪除這一批資料</button>
+  </div>
+  <p class="muted small hint">點每一位人員的那一列，會展開顯示詳細辨識結果（表單對齊預覽、手寫裁切圖與辨識文字、每條規則的檢查說明）；再點一次收合。</p>
+  <table class="main">
+    <thead><tr><th class="c-no">#</th><th class="c-name">姓名（編號）</th><th class="c-cat">類別</th><th class="c-st">整體結果</th><th>退件／需人工核對的項目</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="muted foot"><b>本系統只輔助審核：不會按下任何「審核通過」或「退件」按鈕，「退件」只是建議，請承辦人員確認後自行在簽核系統操作。</b><br>簽名欄只判斷「有沒有簽」與辨識文字和系統姓名的相似度（達 50% 即通過），不判斷筆跡是否為本人。辨識結果僅供審核參考，最後仍以人工判斷為準。</p>
+</main>
+<div id="lightbox" hidden><img alt=""><div class="cap"></div></div>
+<button id="toTop" type="button" title="回到最上面" aria-label="回到最上面" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<script src="viewer.js"></script>
+</body>
+</html>
